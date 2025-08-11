@@ -19,10 +19,7 @@
         transition: background-color 5s ease-in; 
         font-family: "Bitter", serif;
         }
-
-        body.fade-in {
-        background-color: #7aaec0; 
-        }
+        
         p {
         line-height: 2; 
         }
@@ -34,8 +31,24 @@
             text-align: center;
         }
         .card {
-        height: 40rem;
+  height: 40rem;
 }
+
+.card .fade-in-text {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+
+  
+}
+
+
+        
     </style>
 
 
@@ -67,8 +80,8 @@
   <div class="col">
     <div class="card">
       <h3>About</h3>
-      <p>Interval running is a training method that alternates periods of high-intensity running with periods of rest or lower-intensity activity. Unlike steady-state running, which maintains a constant pace, interval running challenges the body with repeated bursts of effort followed by recovery. 
-        <p>This approach is widely used by athletes to improve speed, endurance, and overall performance, and it is equally popular among recreational runners for its efficiency and variety. By combining intense exertion with strategic rest, interval running delivers powerful fitness results in a relatively short amount of time.
+      <p class="fade-in-text">Interval running is a training method that alternates periods of high-intensity running with periods of rest or lower-intensity activity. Unlike steady-state running, which maintains a constant pace, interval running challenges the body with repeated bursts of effort followed by recovery. 
+        <p class="fade-in-text">This approach is widely used by athletes to improve speed, endurance, and overall performance, and it is equally popular among recreational runners for its efficiency and variety. By combining intense exertion with strategic rest, interval running delivers powerful fitness results in a relatively short amount of time.
 
 
     </div>
